@@ -3,5 +3,5 @@
     android:accessibilityFeedbackType="feedbackGeneric"
     android:notificationTimeout="50"
     android:canPerformGestures="true"
-    android:canRetrieveWindowContent="false"
-    android:description="ใช้แตะหน้าจอตามตำแหน่งที่ผู้ใช้กำหนด" />
+    android:canRetrieveWindowContent="false"    
+    android:description="@string/accessibility_description"
